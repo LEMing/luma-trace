@@ -1,11 +1,11 @@
 {
-  "name": "png-to-svg",
+  "name": "luma-trace",
   "version": "0.1.0",
   "description": "High-quality PNG to SVG vectorizer (TypeScript CLI)",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "png-to-svg": "dist/index.js"
+    "luma-trace": "dist/index.js"
   },
   "scripts": {
     "build": "tsc -p .",

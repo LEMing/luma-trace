@@ -1,4 +1,4 @@
-# png-to-svg
+# luma-trace
 
 High-quality PNG to SVG vectorizer (TypeScript CLI) with perceptual color quantization, optional smoothing, morphology cleanup, hole-aware paths, and parallel batch processing.
 
@@ -12,7 +12,7 @@ npm run build
 ## CLI
 
 ```bash
-node dist/index.js <input> [options]
+luma-trace <input> [options]
 ```
 
 - `input`: PNG file or directory
